@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "4.0.0",
+  "modelVersion": "atlas",
+  "artifactSetId": "20260715T045848Z-30e0e7f5",
+  "project": "NYC 311 Priority Atlas",
+  "generatedAtUtc": "2026-07-15T04:59:01.797739+00:00",
+  "files": [
+    {
+      "file": "tracts.geojson",
+      "relativePath": "public/data/tracts.geojson",
+      "byteSize": 16987894,
+      "sha256": "79bf2bceffd46e226b2a96347df293a0a3a1df683c5682dd1136b9e60721d967",
+      "recordCount": 2167
+    },
+    {
+      "file": "tract_details.json",
+      "relativePath": "public/data/tract_details.json",
+      "byteSize": 19663074,
+      "sha256": "82578c7f94408e6fa06a49b5fe2bd37fe689bb7364df32a3e7bfb4f24965ef9d",
+      "recordCount": 2167
+    },
+    {
+      "file": "scenarios.json",
+      "relativePath": "public/data/scenarios.json",
+      "byteSize": 3417212,
+      "sha256": "6a50ba7f070cccb9808e4baef6c290412c88cad7cf3b28039081428e8e4d2808",
+      "recordCount": 550
+    },
+    {
+      "file": "tradeoff.json",
+      "relativePath": "public/data/tradeoff.json",
+      "byteSize": 418678,
+      "sha256": "aa56a48ebb5dc5bc191f071ab3f864ff7a84e228462e40580c96d6509c55d6ea",
+      "recordCount": 550
+    },
+    {
+      "file": "context.json",
+      "relativePath": "public/data/context.json",
+      "byteSize": 12539,
+      "sha256": "dc126b6765783f70e72a86ebe12fcbc4ecfd7a21064f5b6ea9e6ec21b5ff655c",
+      "recordCount": 5
+    },
+    {
+      "file": "workload.json",
+      "relativePath": "public/data/workload.json",
+      "byteSize": 22025241,
+      "sha256": "fea46c94982bad3967f1f2fa16e07abeb36c032a94efc09a86b99a30b4e2df27",
+      "recordCount": 10835
+    },
+    {
+      "file": "metadata.json",
+      "relativePath": "public/data/metadata.json",
+      "byteSize": 3352,
+      "sha256": "a1e65401d0a4217f4a809e3c0f04bfbbfcd9e10ae63fe5921073e24c06fd4d47",
+      "recordCount": 1
+    },
+    {
+      "file": "knowledge_base.json",
+      "relativePath": "server/data/knowledge_base.json",
+      "byteSize": 8629,
+      "sha256": "4dbe7d848cc34ea1ec262334068e30d60a81fc4881a2d2727dfe1fcf48ae9df9",
+      "recordCount": 1
+    },
+    {
+      "file": "evidence.json",
+      "relativePath": "server/data/evidence.json",
+      "byteSize": 10581,
+      "sha256": "e31c59dd536f7e9d251ccc464ebc55d3d6cc549c79e96bb2b4f504a2abeafc29",
+      "recordCount": 48
+    }
+  ]
+}
